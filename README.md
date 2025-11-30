@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" alt="Hello" width="150"/>
-</p>
+
 
 <h1 align="center">Hi 👋, I'm Abdullah Alam</h1>
 <h3 align="center">Frontend Developer | Software Engineer | Web Development Enthusiast</h3>
