@@ -35,8 +35,6 @@ Here are a few of my recent projects:
 - [🎵 Spotify Clone](#) – Music player inspired by Spotify using HTML, CSS, JS.  
 - [🗣 Text-to-Speech Converter](#) – Converts text input to voice in real-time.  
 
-> 🔗 *Links can be updated once projects are live on GitHub Pages or any hosting.*
-
 ---
 
 ### 🌐 Connect with Me
