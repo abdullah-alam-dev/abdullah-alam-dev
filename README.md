@@ -18,7 +18,7 @@ Faisalabad, Pakistan · 7th-semester Software Engineering student · Open to App
 
 ### 🔎 [CausaAI](https://github.com/abdullah-alam-dev/causa-ai) — Evidence-Driven AI Incident Investigator
 
-**Live demo:** [LIVE DEMO URL — pending deployment]
+**Live demo:** https://abdullah-code-causa-ai.hf.space
 
 An AI workbench for investigating software incidents that refuses to bluff: bounded
 Gemini tool calling plans support *and* counterevidence searches, an independent second
@@ -37,7 +37,7 @@ prevented it?") on top.
 
 ### 🛡️ [MCP Business Assistant](https://github.com/abdullah-alam-dev/mcp-business-assistant) — AI that can never change your data without verified human approval
 
-**Live demo:** [LIVE DEMO URL — pending deployment]
+**Live demo:** https://abdullah-code-mcp-business-assistant.hf.space — sign in with the documented demo accounts (`manager / Manager#2026!`, second approver `ops / Ops#2026!`)
 
 A business assistant built on a genuine Model Context Protocol architecture, designed
 so the model **cannot** mutate data even if fully compromised: it can only *propose*
