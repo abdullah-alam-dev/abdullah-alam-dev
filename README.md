@@ -71,7 +71,9 @@ assistant that answers questions about the *live ledger* — doing the maths its
 replying in English, Roman Urdu, or اردو. Ships with a one-click Render deployment
 blueprint (`render.yaml`).
 
-- **Verified:** 39/39 backend tests passed locally (2026-12-06) — double-entry
+**Live demo:** https://abdullah-code-causa-ai.hf.space/flowbooks — register a free account and try it.
+
+- **Verified:** 50/50 backend tests passed locally (2026-12-06) — double-entry
   invariants, invoice mathematics, and reporting (balance sheet, P&L, AR aging);
   see `backend/TESTING.md`. Writing that baseline surfaced two latent defects
   (a case-sensitive import that broke the backend on Linux, and a missing import
