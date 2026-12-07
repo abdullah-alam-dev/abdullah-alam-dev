@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Abdullah Alam — AI Evaluation Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b10"/>
+      <stop offset="1" stop-color="#0d1620"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.18" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.85" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8cebc5"/>
+      <stop offset="0.5" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .sans{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+      .l{white-space:pre}
+      .mono{font-family:'Cascadia Code','JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace}
+      .fade{opacity:0;animation:in .7s ease-out forwards}
+      .l{opacity:0;animation:in .35s ease-out forwards}
+      @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .scan{animation:scan 5s linear infinite}
+      @keyframes scan{from{transform:translateY(0)}to{transform:translateY(300px)}}
+      .pulse{animation:pulse 2.4s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+    </style>
+    <clipPath id="term"><rect x="640" y="70" width="510" height="330" rx="14"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="470" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="470" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="470" rx="22" fill="url(#glowA)"/>
+  <rect width="1200" height="470" rx="22" fill="url(#glowB)"/>
+  <rect x="0.5" y="0.5" width="1199" height="469" rx="22" fill="none" stroke="#1f2d3a"/>
+
+  <!-- Identity -->
+  <g class="sans">
+    <g class="fade" style="animation-delay:.1s">
+      <circle cx="62" cy="96" r="5" fill="#8cebc5" class="pulse"/>
+      <text x="78" y="101" font-size="15" fill="#8cebc5" letter-spacing="2.5" font-weight="600">AVAILABLE FOR AI &amp; SOFTWARE ENGINEERING ROLES</text>
+    </g>
+    <text x="56" y="178" font-size="66" font-weight="800" fill="url(#name)" letter-spacing="-1" class="fade" style="animation-delay:.25s">Abdullah Alam</text>
+    <text x="58" y="222" font-size="25" font-weight="600" fill="#e6edf3" class="fade" style="animation-delay:.45s">AI Evaluation Engineer · Software Engineer</text>
+    <g class="fade" style="animation-delay:.65s" font-size="17" fill="#9fb0c0">
+      <text x="58" y="266">I build the tests that decide whether frontier AI agents</text>
+      <text x="58" y="290">can truly reason and code — and AI products built to pass them.</text>
+    </g>
+    <g class="fade" style="animation-delay:.85s" font-size="14" font-weight="600">
+      <rect x="58" y="320" width="218" height="34" rx="17" fill="#0f2a26" stroke="#1d6b5a"/>
+      <text x="167" y="342" text-anchor="middle" fill="#8cebc5">● Deaimer · Sep 2026 – now</text>
+      <rect x="286" y="320" width="228" height="34" rx="17" fill="#1b1730" stroke="#4c3f86"/>
+      <text x="400" y="342" text-anchor="middle" fill="#c4b5fd">BS Software Engineering · GCUF</text>
+      <rect x="58" y="364" width="200" height="34" rx="17" fill="#13202c" stroke="#2a3b4b"/>
+      <text x="158" y="386" text-anchor="middle" fill="#9fb0c0">Faisalabad, Pakistan</text>
+      <rect x="268" y="364" width="246" height="34" rx="17" fill="#2a2110" stroke="#7a5a12"/>
+      <text x="391" y="386" text-anchor="middle" fill="#fbbf24">3 live AI products · 561 tests</text>
+    </g>
+  </g>
+
+  <!-- Evaluation terminal -->
+  <g class="fade" style="animation-delay:.3s">
+    <rect x="640" y="70" width="510" height="330" rx="14" fill="#0a1118" stroke="#223243"/>
+    <rect x="640" y="70" width="510" height="38" rx="14" fill="#111b25"/>
+    <rect x="640" y="94" width="510" height="14" fill="#111b25"/>
+    <circle cx="664" cy="89" r="6" fill="#ff5f57"/><circle cx="684" cy="89" r="6" fill="#febc2e"/><circle cx="704" cy="89" r="6" fill="#28c840"/>
+    <text x="895" y="94" text-anchor="middle" class="mono" font-size="13" fill="#6b7d8f">eval-harness — frontier agent</text>
+  </g>
+  <g clip-path="url(#term)">
+    <rect x="640" y="108" width="510" height="2" fill="#8cebc5" opacity="0.10" class="scan"/>
+  </g>
+  <g class="mono" font-size="13.5" xml:space="preserve">
+    <text x="660" y="140" class="l" style="animation-delay:.9s"><tspan fill="#5eead4">~/evals</tspan><tspan fill="#6b7d8f"> $ </tspan><tspan fill="#e6edf3">harness run --suite expert-reasoning</tspan></text>
+    <text x="660" y="170" class="l" style="animation-delay:1.5s" fill="#9fb0c0">▸ task      <tspan fill="#e6edf3">codebase seeded with subtle,</tspan></text>
+    <text x="660" y="190" class="l" style="animation-delay:1.7s" fill="#e6edf3">            interacting bugs</text>
+    <text x="660" y="216" class="l" style="animation-delay:2.2s" fill="#9fb0c0">▸ sandbox   <tspan fill="#e6edf3">docker · unprivileged · pinned</tspan></text>
+    <text x="660" y="242" class="l" style="animation-delay:2.8s" fill="#9fb0c0">▸ verifier  <tspan fill="#e6edf3">property-based · mutation-tested</tspan></text>
+    <text x="660" y="268" class="l" style="animation-delay:3.4s" fill="#9fb0c0">▸ fuzzing   <tspan fill="#e6edf3">adversarial inputs ···· </tspan><tspan fill="#8cebc5">0 escapes</tspan></text>
+    <text x="660" y="294" class="l" style="animation-delay:4.1s" fill="#9fb0c0">▸ agent     <tspan fill="#e6edf3">"looks right" ·········· </tspan><tspan fill="#ff7b72" font-weight="700">✘ REJECTED</tspan></text>
+    <text x="660" y="320" class="l" style="animation-delay:4.8s" fill="#9fb0c0">▸ review    <tspan fill="#e6edf3">independent experts ···· </tspan><tspan fill="#8cebc5" font-weight="700">✔ PASSED</tspan></text>
+    <text x="660" y="362" class="l" style="animation-delay:5.6s"><tspan fill="#5eead4">~/evals</tspan><tspan fill="#6b7d8f"> $ </tspan><tspan fill="#e6edf3">ship --only-if verified</tspan><tspan fill="#8cebc5" class="cursor"> █</tspan></text>
+  </g>
+
+  <text x="600" y="446" text-anchor="middle" class="mono fade" style="animation-delay:6.2s" font-size="13" fill="#4f6273" letter-spacing="1">if it can't be verified, it doesn't ship.</text>
+</svg>
