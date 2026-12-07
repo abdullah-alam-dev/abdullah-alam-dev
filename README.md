@@ -5,18 +5,18 @@
 <p align="center">
   <a href="https://linkedin.com/in/abdullah-alam-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:abdullahalamcs@gmail.com"><img src="https://img.shields.io/badge/Email-abdullahalamcs@gmail.com-0d1620?style=for-the-badge&logo=gmail&logoColor=8cebc5&labelColor=0d1620" alt="Email"/></a>
-  <a href="#-flagship-projects--click-any-card-to-open-its-live-demo"><img src="https://img.shields.io/badge/%E2%96%B6_3_Live_AI_demos-0d1620?style=for-the-badge&labelColor=0d1620&color=1d6b5a" alt="Live demos"/></a>
+  <a href="#-flagship-projects--click-any-card-to-open-its-live-demo"><img src="https://img.shields.io/badge/%E2%96%B6_4_Live_projects-0d1620?style=for-the-badge&labelColor=0d1620&color=1d6b5a" alt="Live demos"/></a>
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="3 live AI products · 561 automated tests · 35 typed AI tools · 3 languages"/>
+  <img src="assets/stats.svg" width="100%" alt="4 shipped products · 561 automated tests · 35 typed AI tools · 3 languages"/>
 </p>
 
 ## 👋 About me
 
 I'm a Software Engineer working as an **AI Evaluation Engineer** — my job is to find out whether frontier AI agents can *really* reason and code, by building benchmark tasks they can't pattern-match their way through and verifiers that can't be fooled.
 
-That work shapes everything I build. My own AI products treat the model as the **least-trusted component**: every figure is checked against its source, every write is gated by a human, and every claim is backed by a test.
+That work shapes everything I build. My own AI products treat the model as the **least-trusted component**: every figure is checked against its source, every write is gated by a human, and every claim is backed by a test. Beyond AI, I ship native Android too — like **GeoTaskPro**, a location-aware reminder app in Kotlin.
 
 ---
 
@@ -60,7 +60,15 @@ That work shapes everything I build. My own AI products treat the model as the *
   <sub>click <i>Try Aria with a demo company</i> — no sign-up — then ask in any of 3 languages</sub>
 </p>
 
-<sub>💤 The demos run on free cloud hosting and may take ~30–60 s to wake up on the first visit.</sub>
+<a href="https://github.com/abdullah-alam-dev/GeoTaskPro/releases/latest"><img src="assets/card-geo.svg" width="100%" alt="GeoTaskPro — Android location-based task reminders. Download the APK."/></a>
+
+<p align="center">
+  <a href="https://github.com/abdullah-alam-dev/GeoTaskPro/releases/latest"><b>📲 Download APK</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/abdullah-alam-dev/GeoTaskPro"><b>Source code</b></a> &nbsp;·&nbsp;
+  <sub>long-press the map to drop a task → walk within 2.5 km → get reminded</sub>
+</p>
+
+<sub>💤 The web demos run on free cloud hosting and may take ~30–60 s to wake up on the first visit.</sub>
 
 ---
 
@@ -73,7 +81,7 @@ That work shapes everything I build. My own AI products treat the model as the *
 ## 🛠️ Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,nodejs,express,postgres,sqlite,tailwind,vite,docker,githubactions,git,linux&perline=15&theme=dark" alt="Python, FastAPI, TypeScript, JavaScript, React, Node.js, Express, PostgreSQL, SQLite, Tailwind, Vite, Docker, GitHub Actions, Git, Linux"/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,nodejs,express,postgres,sqlite,kotlin,androidstudio,tailwind,vite,docker,githubactions,git,linux&perline=17&theme=dark" alt="Python, FastAPI, TypeScript, JavaScript, React, Node.js, Express, PostgreSQL, SQLite, Tailwind, Vite, Docker, GitHub Actions, Git, Linux"/>
 </p>
 
 | Area | Stack |
@@ -82,6 +90,7 @@ That work shapes everything I build. My own AI products treat the model as the *
 | 🧪 **Testing & verification** | pytest · property-based testing · mutation testing · adversarial fuzzing · reference implementations · Vitest · Playwright · axe |
 | ⚙️ **Backend** | Python · FastAPI · Node.js · Express · PostgreSQL · SQLite · REST & SSE |
 | 🎨 **Frontend** | React · TypeScript · Tailwind CSS · Vite |
+| 📱 **Mobile** | Kotlin · Android · Coroutines · MVVM · Room · Google Maps SDK · Fused Location |
 | 🐳 **Infrastructure** | Docker (sandboxed, reproducible) · GitHub Actions CI · Hugging Face Spaces · Vercel |
 
 ---
