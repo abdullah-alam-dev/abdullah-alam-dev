@@ -39,7 +39,7 @@ That work shapes everything I build. My own AI products treat the model as the *
 <a href="https://abdullah-code-causa-ai.hf.space"><img src="assets/card-causa.svg" width="100%" alt="CausaAI — evidence-driven AI incident investigator. Open the live demo."/></a>
 
 <p align="center">
-  <a href="https://abdullah-code-causa-ai.hf.space"><b>▶ Live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://abdullah-code-causa-ai.hf.space"><b>🌐 Live demo</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/abdullah-alam-dev/causa-ai"><b>Source code</b></a> &nbsp;·&nbsp;
   <sub>pick an incident → choose <i>Gemini + skeptic</i> → watch it investigate</sub>
 </p>
@@ -47,7 +47,7 @@ That work shapes everything I build. My own AI products treat the model as the *
 <a href="https://abdullah-code-mcp-business-assistant.hf.space"><img src="assets/card-mcp.svg" width="100%" alt="MCP Business Assistant — an AI that can never change your data on its own. Open the live demo."/></a>
 
 <p align="center">
-  <a href="https://abdullah-code-mcp-business-assistant.hf.space"><b>▶ Live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://abdullah-code-mcp-business-assistant.hf.space"><b>🌐 Live demo</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/abdullah-alam-dev/mcp-business-assistant"><b>Source code</b></a> &nbsp;·&nbsp;
   <sub>sign in as <code>manager</code> → ask for a price change → approve it as <code>ops</code></sub>
 </p>
@@ -55,7 +55,7 @@ That work shapes everything I build. My own AI products treat the model as the *
 <a href="https://abdullah-code-causa-ai.hf.space/aria"><img src="assets/card-aria.svg" width="100%" alt="Aria — AI accounting assistant in English, Roman Urdu and Urdu. Open the live demo."/></a>
 
 <p align="center">
-  <a href="https://abdullah-code-causa-ai.hf.space/aria"><b>▶ Live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://abdullah-code-causa-ai.hf.space/aria"><b>🌐 Live demo</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/abdullah-alam-dev/aria-ai-accounting-assistant"><b>Source code</b></a> &nbsp;·&nbsp;
   <sub>click <i>Try Aria with a demo company</i> — no sign-up — then ask in any of 3 languages</sub>
 </p>
@@ -76,7 +76,7 @@ That work shapes everything I build. My own AI products treat the model as the *
   <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,nodejs,express,postgres,sqlite,tailwind,vite,docker,githubactions,git,linux&perline=15&theme=dark" alt="Python, FastAPI, TypeScript, JavaScript, React, Node.js, Express, PostgreSQL, SQLite, Tailwind, Vite, Docker, GitHub Actions, Git, Linux"/>
 </p>
 
-| | |
+| Area | Stack |
 |---|---|
 | 🧠 **AI & LLM engineering** | Gemini (native tool calling, streaming) · Model Context Protocol · RAG (BM25 / TF-IDF) · agent evaluation & trace analysis · prompt-injection defence |
 | 🧪 **Testing & verification** | pytest · property-based testing · mutation testing · adversarial fuzzing · reference implementations · Vitest · Playwright · axe |
@@ -88,7 +88,7 @@ That work shapes everything I build. My own AI products treat the model as the *
 
 ## 🎓 Education
 
-| | | |
+| | Qualification | Details |
 |---|---|---|
 | 🎓 | **BS Software Engineering** — Government College University Faisalabad (GCUF) | Graduated **June 2026** · CGPA **3.42 / 4.00** |
 | 📜 | **Web & Mobile App Development** (Certification) — Saylani Mass IT Training (SMIT) | Completed **2026** |
