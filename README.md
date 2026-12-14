@@ -29,6 +29,10 @@ That obsession shapes everything I ship. In my systems the model is the **least-
 
 <img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
+<div align="center">
+<img src="docs/readme/top-projects-header.svg" width="100%" alt="Top projects — 5 flagships and 5 AI products. Every card is clickable."/>
+</div>
+
 ## ✦ The Flagship Constellation
 
 <div align="center">
@@ -65,16 +69,22 @@ That obsession shapes everything I ship. In my systems the model is the **least-
 ## 🤖 AI Products
 
 <div align="center">
-<img src="docs/readme/products-strip.svg" width="100%" alt="CausaAI 6/6 root causes · MCP Assistant 22 tools 358 tests · Aria 13 tools 43/43 · FlowBooks 72 tests 3 languages · GeoTaskPro Kotlin APK live"/>
-</div>
 
-| | Product | The magic | The proof | Live |
-|:--:|---|---|---|---|
-| 🕵️ | **[CausaAI](https://github.com/abdullah-alam-dev/causa-ai)** | Incident investigator that cross-examines its own conclusions — native tool calling, adversarial skeptic, counterfactual simulation | **6/6** root causes · 0/6 false accusations · 100% valid citations · 58 tests | [▶ Demo](https://abdullah-code-causa-ai.hf.space) |
-| 🛡️ | **[MCP Business Assistant](https://github.com/abdullah-alam-dev/mcp-business-assistant)** | An AI that can never change your data on its own — genuine Model Context Protocol, human-approved writes, sealed audit chain | **22** typed MCP tools · Ed25519 identities · 403 separation of duties · 358 backend tests / 91% | [▶ Demo](https://abdullah-code-mcp-business-assistant.hf.space) |
-| 💬 | **[Aria](https://github.com/abdullah-alam-dev/aria-ai-accounting-assistant)** | Ask in English, Roman Urdu or اردو — answers grounded in live books | 13 read-only tools · 129 tests · **43/43** retrieval | [▶ Demo](https://abdullah-code-causa-ai.hf.space/aria) |
-| 📚 | **[FlowBooks](https://github.com/abdullah-alam-dev/FlowBooks-Online)** | Your books can talk — double-entry accounting/ERP, Aria streaming in three languages | Double-entry core · token streaming · 72 tests | [▶ Demo](https://abdullah-code-causa-ai.hf.space/flowbooks) |
-| 📍 | **[GeoTaskPro](https://github.com/abdullah-alam-dev/GeoTaskPro)** | Reminders that know *where* you are, not just *when* — geofence hysteresis, buzzes once at the right place | Kotlin · Room · Google Maps · ≤2,500 m notify / >3,000 m re-arm | [📲 APK](https://github.com/abdullah-alam-dev/GeoTaskPro/releases/latest) |
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://abdullah-code-causa-ai.hf.space"><img src="docs/readme/card-causa.svg" width="100%" alt="CAUSAAI — cross-examines its own conclusions. 6/6 root causes, 0/6 false accusations, 58 tests. Live demo."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/causa-ai">🕵️ CausaAI</a></b> · <a href="https://abdullah-code-causa-ai.hf.space">▶ Demo</a><br/><sub>Native tool calling · adversarial skeptic · counterfactual simulation · provenance verification</sub></td>
+<td align="center" width="50%"><a href="https://abdullah-code-mcp-business-assistant.hf.space"><img src="docs/readme/card-mcp.svg" width="100%" alt="MCP BUSINESS ASSISTANT — an AI that can never act alone. 22 typed MCP tools, Ed25519 identities, 358 tests. Live demo."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/mcp-business-assistant">🛡️ MCP Business Assistant</a></b> · <a href="https://abdullah-code-mcp-business-assistant.hf.space">▶ Demo</a><br/><sub>Genuine Model Context Protocol · human-approved writes · sealed audit chain · 91% coverage</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://abdullah-code-causa-ai.hf.space/aria"><img src="docs/readme/card-aria.svg" width="100%" alt="ARIA — ask in English, Roman Urdu or Urdu. 13 read-only tools, 129 tests, 43/43 retrieval. Live demo."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/aria-ai-accounting-assistant">💬 Aria</a></b> · <a href="https://abdullah-code-causa-ai.hf.space/aria">▶ Demo</a><br/><sub>Answers grounded in live books, in the language you think in</sub></td>
+<td align="center" width="50%"><a href="https://abdullah-code-causa-ai.hf.space/flowbooks"><img src="docs/readme/card-flowbooks.svg" width="100%" alt="FLOWBOOKS — your books can talk. Double-entry core, Aria streaming in 3 languages, 72 tests. Live demo."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/FlowBooks-Online">📚 FlowBooks</a></b> · <a href="https://abdullah-code-causa-ai.hf.space/flowbooks">▶ Demo</a><br/><sub>Accounting/ERP with a double-entry heart and a trilingual voice</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><a href="https://github.com/abdullah-alam-dev/GeoTaskPro/releases/latest"><img src="docs/readme/card-geotask.svg" width="50%" alt="GEOTASKPRO — reminders that know where you are. Kotlin, Room, Google Maps, notify at 2,500 m, re-arm beyond 3,000 m. Download APK."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/GeoTaskPro">📍 GeoTaskPro</a></b> · <a href="https://github.com/abdullah-alam-dev/GeoTaskPro/releases/latest">📲 APK v1.0.0</a><br/><sub>Geofence hysteresis — buzzes once, at the right place, never at the boundary</sub></td>
+</tr>
+</table>
+
+</div>
 
 <sub>💤 Hugging Face demos run on free hosting and may take ~30–60 s to wake on first visit.</sub>
 
