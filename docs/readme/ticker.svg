@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#07122e"/><stop offset=".5" stop-color="#123a6b"/><stop offset="1" stop-color="#07122e"/></linearGradient><clipPath id="c"><rect width="1200" height="64" rx="32"/></clipPath></defs>
+<style>
+text{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes shine{0%{transform:translateX(-700px) skewX(-18deg)}100%{transform:translateX(1500px) skewX(-18deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinR{to{transform:rotate(-360deg)}}
+@keyframes dash{to{stroke-dashoffset:-120}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes wave{0%{transform:translateX(0)}100%{transform:translateX(-300px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+ @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-1600px)}} .m{animation:marq 26s linear infinite}</style>
+<g clip-path="url(#c)"><rect width="1200" height="64" fill="url(#g)"/><g class="m" font-size="22" font-weight="800" fill="#d9f7ff"><text x="20" y="41">👽 FIRST CONTACT · 88 TESTS &#160;✦&#160; 🛩️ BLACK BOX · 100% FAITHFULNESS &#160;✦&#160; 🔎 GROUNDTRUTH · 175 GOLDEN QUESTIONS &#160;✦&#160; ⚡ LIVEWIRE · 1.66 MS FIRST TOKEN &#160;✦&#160; 🚨 WAR ROOM · SURVIVE 14 DAYS &#160;✦&#160; 🛡️ 22 MCP TOOLS &#160;✦&#160; 💬 3 LANGUAGES &#160;✦&#160; </text><text x="1620" y="41">👽 FIRST CONTACT · 88 TESTS &#160;✦&#160; 🛩️ BLACK BOX · 100% FAITHFULNESS &#160;✦&#160; 🔎 GROUNDTRUTH · 175 GOLDEN QUESTIONS &#160;✦&#160; ⚡ LIVEWIRE · 1.66 MS FIRST TOKEN &#160;✦&#160; 🚨 WAR ROOM · SURVIVE 14 DAYS &#160;✦&#160; 🛡️ 22 MCP TOOLS &#160;✦&#160; 💬 3 LANGUAGES &#160;✦&#160; </text></g></g>
+<rect width="1198" height="62" x="1" y="1" rx="32" fill="none" stroke="#2a6a8f" stroke-width="2"/></svg>
