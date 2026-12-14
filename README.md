@@ -1,63 +1,84 @@
 <div align="center">
 
-<img src="docs/readme/hero-profile.svg" width="100%" alt="Abdullah Alam — AI Evaluation Engineer. Building AI that can be verified: grounded answers, checked numbers, human-approved actions."/>
+<img src="docs/readme/hero-epic.svg" width="100%" alt="Abdullah Alam — AI Evaluation Engineer at Deaimer. Building AI that can be verified. Five live flagships orbiting: First Contact, Black Box, GroundTruth, Livewire, War Room."/>
 
-### I build the tests that decide whether frontier AI can *really* reason — and AI products built to pass them.
+<img src="docs/readme/ticker.svg" width="100%" alt="First Contact 88 tests · Black Box 100% faithfulness · GroundTruth 175 golden questions · Livewire 1.66 ms first token · War Room survive 14 days · 22 MCP tools · 3 languages"/>
+
+### I build the tests that decide whether frontier AI can *really* reason —<br/>and AI products built to pass them.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdullah-alam-dev)
 [![Email](https://img.shields.io/badge/Email-abdullahalamcs@gmail.com-0d1620?style=for-the-badge&logo=gmail&logoColor=8cebc5&labelColor=0d1620)](mailto:abdullahalamcs@gmail.com)
-[![Live flagships](https://img.shields.io/badge/%E2%96%B6_5_Live_Flagships-0d1620?style=for-the-badge&labelColor=0d1620&color=1d6b5a)](#-the-flagship-constellation)
-[![Faisalabad](https://img.shields.io/badge/%F0%9F%93%8D_Faisalabad%2C_Pakistan-0d1620?style=for-the-badge&labelColor=0d1620&color=123a8f)](#-about)
+[![Faisalabad](https://img.shields.io/badge/%F0%9F%93%8D_Faisalabad%2C_Pakistan-0d1620?style=for-the-badge&labelColor=0d1620&color=123a8f)](#-the-journey)
 
-<img src="docs/readme/proof-strip.svg" width="100%" alt="5 live flagships · 408 flagship tests · 235 golden eval cases · 1.000 faithfulness · 3 languages · 22 MCP tools"/>
-
-**[Flagships](#-the-flagship-constellation) · [AI Products](#-ai-products) · [More Builds](#-more-builds) · [Philosophy](#-how-i-build) · [Experience](#-experience) · [Toolbox](#-toolbox) · [Education](#-education) · [Connect](#-connect)**
+**[✦ Flagships](#-the-flagship-constellation) · [🏆 Trophies](#-trophy-room) · [🤖 AI Products](#-ai-products) · [🧠 Philosophy](#-how-i-build) · [🛠️ Toolbox](#-toolbox) · [🌌 Journey](#-the-journey) · [🧰 More Builds](#-more-builds) · [🤝 Connect](#-connect)**
 
 </div>
 
-<img src="docs/readme/divider.svg" width="100%" alt="Grounded · Governed · Verifiable"/>
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
-## 👋 About
+## 👋 Who's behind the signal?
 
-I'm **Abdullah Alam**, an **AI Evaluation Engineer at Deaimer** and an **Applied AI Engineer** building **grounded, governed, verifiable LLM systems** — from Faisalabad, Pakistan.
+I'm **Abdullah Alam** — **AI Evaluation Engineer at Deaimer**, **Applied AI Engineer**, from **Faisalabad, Pakistan**.
 
-My job is to find out whether frontier AI agents can *really* reason and code, by building benchmark tasks they can't pattern-match their way through and verifiers that can't be fooled. That work shapes everything I ship: my own AI products treat the model as the **least-trusted component** — every figure checked against its source, every write gated by a human, every claim backed by a test.
+My job: find out whether frontier AI agents can *really* reason and code — by building benchmark tasks they can't pattern-match through, and verifiers that can't be fooled.
 
-> **The proof is playable.** Five flagship systems are live in your browser right now — no server, no sign-up, no API key. Click one.
+That obsession shapes everything I ship. In my systems the model is the **least-trusted component**: every figure checked against its source, every write gated by a human, every claim backed by a test.
 
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
+> ### ▶ The proof is playable.
+> Five flagship systems are **live in your browser right now** — no server, no sign-up, no API key. **Click a card.**
+
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
 ## ✦ The Flagship Constellation
 
 <div align="center">
-<img src="docs/readme/flagship-constellation.svg" width="100%" alt="The five live flagships: First Contact, Black Box, GroundTruth, Livewire, War Room"/>
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://abdullah-alam-dev.github.io/first-contact/"><img src="docs/readme/card-first-contact.svg" width="100%" alt="FIRST CONTACT — an alien speaks a language invented fresh for you. 120 words, 5,000/5,000 round-trip, 88 tests. Play live."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/first-contact">👽 FIRST CONTACT</a></b> · <a href="https://abdullah-alam-dev.github.io/first-contact/">▶ Play live</a><br/><sub>No translator. No dictionary. Learn it by pointing — or never understand its final question. 6 word orders · 5 missions · 4 endings</sub></td>
+<td align="center" width="50%"><a href="https://abdullah-alam-dev.github.io/blackbox/"><img src="docs/readme/card-blackbox.svg" width="100%" alt="BLACK BOX — the flight recorder for AI apps. 93.9% accuracy, 100% faithfulness, 80 tests. Play live."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/blackbox">🛩️ BLACK BOX</a></b> · <a href="https://abdullah-alam-dev.github.io/blackbox/">▶ Play live</a><br/><sub>Replay any bad answer step by step and watch the fabricated citation turn red. 60 golden evals · CI gate proven both ways</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://abdullah-alam-dev.github.io/groundtruth/"><img src="docs/readme/card-groundtruth.svg" width="100%" alt="GROUNDTRUTH — RAG that proves every sentence. 175 golden questions, faithfulness 1.000, 90 tests. Play live."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/groundtruth">🔎 GROUNDTRUTH</a></b> · <a href="https://abdullah-alam-dev.github.io/groundtruth/">▶ Play live</a><br/><sub>Hybrid retrieval, transparent reranker, citations enforced, contradictions surfaced, refusal when the docs can't prove it. Citation coverage 1.000 · recall@5 0.980</sub></td>
+<td align="center" width="50%"><a href="https://abdullah-alam-dev.github.io/livewire/"><img src="docs/readme/card-livewire.svg" width="100%" alt="LIVEWIRE — talk to an AI, watch every millisecond. First token p50 1.66 ms, 800 ms budget, 70 tests. Play live."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/livewire">⚡ LIVEWIRE</a></b> · <a href="https://abdullah-alam-dev.github.io/livewire/">▶ Play live</a><br/><sub>Live latency waterfall, barge-in interruption, a degradation ladder that never dead-ends. 37 E2E checks</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><a href="https://abdullah-alam-dev.github.io/war-room/"><img src="docs/readme/card-warroom.svg" width="50%" alt="WAR ROOM — you're in charge, everything is on fire. 14 days, 3 advisors, 80 tests. Play live."/></a><br/><b><a href="https://github.com/abdullah-alam-dev/war-room">🚨 WAR ROOM</a></b> · <a href="https://abdullah-alam-dev.github.io/war-room/">▶ Play live</a><br/><sub>Three AI advisors argue, consequences compound, a newspaper judges you every morning. 5 crisis presets + custom scenarios · deterministic seeded play</sub></td>
+</tr>
+</table>
+
+<sub>Flagship tests: 88 + 80 + 90 + 70 + 80 = <b>408</b> · Golden eval cases: 175 + 60 = <b>235</b> · Arithmetic shown, nothing inflated.</sub>
+
 </div>
 
-| | Flagship | The magic | The proof | Play |
-|:--:|---|---|---|---|
-| 👽 | **[FIRST CONTACT](https://github.com/abdullah-alam-dev/first-contact)** | An alien speaks a language invented fresh for *you* — 120 words, grammar that changes by seed. No translator. Learn it by pointing, or never understand its final question. | 6 word orders · **5,000/5,000** sentence round-trip · 88 tests · 5 missions · 4 endings | [▶ Live](https://abdullah-alam-dev.github.io/first-contact/) |
-| 🛩️ | **[BLACK BOX](https://github.com/abdullah-alam-dev/blackbox)** | The flight recorder for AI apps — replay any bad answer step by step and watch the fabricated citation turn red. | 60 golden evals · **93.9%** accuracy · **100%** faithfulness · CI gate proven both ways · 80 tests | [▶ Live](https://abdullah-alam-dev.github.io/blackbox/) |
-| 🔎 | **[GROUNDTRUTH](https://github.com/abdullah-alam-dev/groundtruth)** | RAG that proves every sentence — hybrid retrieval, transparent reranker, citations enforced, contradictions surfaced, refusal when the docs can't prove it. | 175 golden questions · faithfulness **1.000** · citation coverage **1.000** · recall@5 0.980 · 90 tests | [▶ Live](https://abdullah-alam-dev.github.io/groundtruth/) |
-| ⚡ | **[LIVEWIRE](https://github.com/abdullah-alam-dev/livewire)** | Talk to an AI and watch every millisecond — live latency waterfall, barge-in interruption, a degradation ladder that never dead-ends. | First token p50 **1.66 ms** on my laptop · 800 ms budget line · 70 tests · 37 E2E checks | [▶ Live](https://abdullah-alam-dev.github.io/livewire/) |
-| 🚨 | **[WAR ROOM](https://github.com/abdullah-alam-dev/war-room)** | You're in charge. Everything is on fire. Three AI advisors argue, consequences compound, a newspaper judges you every morning. Survive 14 days. | 5 crisis presets + custom scenarios · deterministic seeded play · 80 tests | [▶ Live](https://abdullah-alam-dev.github.io/war-room/) |
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
-<sub>Flagship test total: 88 + 80 + 90 + 70 + 80 = **408**. Golden eval cases: 175 (GroundTruth) + 60 (Black Box) = **235**. Arithmetic shown, nothing inflated.</sub>
+## 🏆 Trophy Room
 
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
+<div align="center">
+<img src="docs/readme/trophies.svg" width="100%" alt="5 live flagships · 408 flagship tests · 235 golden cases · 1.000 faithfulness · 22 MCP tools · 3 languages"/>
+<img src="docs/readme/stats-dashboard.svg" width="100%" alt="Flagship tests per project totalling 408, 235 golden eval cases split 175 GroundTruth and 60 Black Box, Aria in English, Roman Urdu and Urdu with 43/43 retrieval"/>
+</div>
+
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
 ## 🤖 AI Products
 
-| | Product | What it does | Proof | Live |
+<div align="center">
+<img src="docs/readme/products-strip.svg" width="100%" alt="CausaAI 6/6 root causes · MCP Assistant 22 tools 358 tests · Aria 13 tools 43/43 · FlowBooks 72 tests 3 languages · GeoTaskPro Kotlin APK live"/>
+</div>
+
+| | Product | The magic | The proof | Live |
 |:--:|---|---|---|---|
-| 🕵️ | **[CausaAI](https://github.com/abdullah-alam-dev/causa-ai)** | Evidence-driven incident investigator that cross-examines its own conclusions — native tool calling, adversarial skeptic, counterfactual simulation. | **6/6** root causes · 0/6 false accusations · 100% valid citations · 58 tests | [▶ Demo](https://abdullah-code-causa-ai.hf.space) |
-| 🛡️ | **[MCP Business Assistant](https://github.com/abdullah-alam-dev/mcp-business-assistant)** | An AI that can never change your data on its own — genuine Model Context Protocol, human-approved writes, cryptographically sealed audit chain. | **22** typed MCP tools · Ed25519 identities · 403 separation of duties · 358 backend tests / 91% | [▶ Demo](https://abdullah-code-mcp-business-assistant.hf.space) |
-| 💬 | **[Aria](https://github.com/abdullah-alam-dev/aria-ai-accounting-assistant)** | Trilingual accounting assistant — ask in English, Roman Urdu or اردو, get answers grounded in live books. | 13 read-only tools · 129 tests · **43/43** retrieval cases | [▶ Demo](https://abdullah-code-causa-ai.hf.space/aria) |
-| 📚 | **[FlowBooks](https://github.com/abdullah-alam-dev/FlowBooks-Online)** | Your books can talk — double-entry accounting/ERP with Aria streaming answers in three languages. | Double-entry core · token streaming · 72 tests | [▶ Demo](https://abdullah-code-causa-ai.hf.space/flowbooks) |
-| 📍 | **[GeoTaskPro](https://github.com/abdullah-alam-dev/GeoTaskPro)** | Android reminders that know *where* you are, not just *when* — geofence hysteresis so it buzzes once, at the right place. | Kotlin · Room · Google Maps · ≤2,500 m notify / >3,000 m re-arm | [📲 APK](https://github.com/abdullah-alam-dev/GeoTaskPro/releases/latest) |
+| 🕵️ | **[CausaAI](https://github.com/abdullah-alam-dev/causa-ai)** | Incident investigator that cross-examines its own conclusions — native tool calling, adversarial skeptic, counterfactual simulation | **6/6** root causes · 0/6 false accusations · 100% valid citations · 58 tests | [▶ Demo](https://abdullah-code-causa-ai.hf.space) |
+| 🛡️ | **[MCP Business Assistant](https://github.com/abdullah-alam-dev/mcp-business-assistant)** | An AI that can never change your data on its own — genuine Model Context Protocol, human-approved writes, sealed audit chain | **22** typed MCP tools · Ed25519 identities · 403 separation of duties · 358 backend tests / 91% | [▶ Demo](https://abdullah-code-mcp-business-assistant.hf.space) |
+| 💬 | **[Aria](https://github.com/abdullah-alam-dev/aria-ai-accounting-assistant)** | Ask in English, Roman Urdu or اردو — answers grounded in live books | 13 read-only tools · 129 tests · **43/43** retrieval | [▶ Demo](https://abdullah-code-causa-ai.hf.space/aria) |
+| 📚 | **[FlowBooks](https://github.com/abdullah-alam-dev/FlowBooks-Online)** | Your books can talk — double-entry accounting/ERP, Aria streaming in three languages | Double-entry core · token streaming · 72 tests | [▶ Demo](https://abdullah-code-causa-ai.hf.space/flowbooks) |
+| 📍 | **[GeoTaskPro](https://github.com/abdullah-alam-dev/GeoTaskPro)** | Reminders that know *where* you are, not just *when* — geofence hysteresis, buzzes once at the right place | Kotlin · Room · Google Maps · ≤2,500 m notify / >3,000 m re-arm | [📲 APK](https://github.com/abdullah-alam-dev/GeoTaskPro/releases/latest) |
 
-<sub>💤 The Hugging Face demos run on free hosting and may take ~30–60 s to wake on first visit.</sub>
+<sub>💤 Hugging Face demos run on free hosting and may take ~30–60 s to wake on first visit.</sub>
 
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
 ## 🧠 How I Build
 
@@ -73,74 +94,68 @@ flowchart LR
     H --> E[🔏 Execute once<br/>sealed audit chain]
 ```
 
-- **Grounded** — every claim cites its source; unsupported claims are dropped, flagged, or refused. Never hallucinated quietly.
-- **Governed** — the model proposes, humans approve, execution is sealed and auditable. Separation of duties enforced in code, not policy docs.
-- **Verifiable** — golden eval sets, deterministic checkers (never "an LLM judges the LLM"), CI regression gates, and numbers that reproduce exactly.
+- **🌱 Grounded** — every claim cites its source; unsupported claims are dropped, flagged, or refused. Never hallucinated quietly.
+- **🛡️ Governed** — the model proposes, humans approve, execution is sealed and auditable. Separation of duties in code, not policy docs.
+- **🔬 Verifiable** — golden eval sets, deterministic checkers (never "an LLM judges the LLM"), CI regression gates, numbers that reproduce exactly.
 
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
+### 💼 AI Evaluation Engineer — **Deaimer** · Faisalabad, Pakistan · `Sep 2026 – Present`
 
-## 💼 Experience
+🎯 Benchmark tasks for frontier agents · 🐛 Realistic codebases seeded with subtle interacting bugs · ✅ Exact property-based verifiers, mutation testing, adversarial fuzzing · 🔬 Agent-trace failure analysis · 🔒 Sandboxed, deterministic, tamper-proof eval environments
 
-### AI Evaluation Engineer — **Deaimer** · Faisalabad, Pakistan
-`Sep 2026 – Present`
-
-- 🎯 Build high-stakes benchmark tasks measuring real reasoning and coding ability of frontier AI agents.
-- 🐛 Engineer realistic codebases seeded with subtle, interacting bugs — output that *looks* correct, so agents must reason instead of pattern-match.
-- ✅ Write exact, property-based verifiers (Python/pytest) with independent reference implementations, mutation testing and adversarial fuzzing.
-- 🔬 Study agent traces and pass rates to find where models fail, then rework tasks toward genuine expert-level reasoning.
-- 🔒 Sandboxed, deterministic, tamper-proof evaluation environments with pinned dependencies and reproducible builds.
-
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
-
-## 🧰 More Builds
-
-| Build | What it is | Live |
-|---|---|---|
-| ⚡ **[TechGear / Novagear](https://github.com/abdullah-alam-dev/techgear)** | Precision-gear storefront — 8 devices, Zustand cart, Framer Motion (Next.js 16 + React 19) | [▶ Live](https://techgear-one.vercel.app) |
-| 🌅 **[Morrow Workspace](https://github.com/abdullah-alam-dev/morrow-workspace)** | Calm local-first team workspace — kanban/list/calendar, command palette, undo/redo | [▶ Live](https://morrow-workspace.vercel.app) |
-| 🛍️ **[Nova Market](https://github.com/abdullah-alam-dev/product-catalog-app)** | Tiny storefront with big manners — CRUD, search, cart, undo (Next.js 14 + TypeScript) | [▶ Live](https://abdullah-alam-dev.github.io/product-catalog-app/) |
-| 🏧 **[ATM Machine UI](https://github.com/abdullah-alam-dev/atm-machine-ui)** | Insert the card, feel the machine — keypad, cash, receipt, PIN lockout (vanilla TypeScript) | [▶ Live](https://abdullah-alam-dev.github.io/atm-machine-ui/) |
-| 💻 **[ATM CLI](https://github.com/abdullah-alam-dev/atm-cli-typescript)** | A whole bank branch in your terminal — zero runtime deps, **70 tests** | — |
-| ✅ **[To-Do, Taken Seriously](https://github.com/abdullah-alam-dev/todo-app-typescript)** | Quick-add parsing, drag-and-drop, undo ×20, import/export (vanilla TypeScript, 0 deps) | [▶ Live](https://abdullah-alam-dev.github.io/todo-app-typescript/) |
-| 🏥 **[ClinicFlow](https://github.com/abdullah-alam-dev/clinicflow-landing-page)** | Multi-page clinic SaaS landing experience (HTML/CSS/vanilla JS) | [▶ Live](https://abdullah-alam-dev.github.io/clinicflow-landing-page/) |
-| 🎵 **[Spotify Clone](https://github.com/abdullah-alam-dev/Spotify-clone)** | Press play — the library builds itself from folders (10 albums · 28 songs, vanilla JS) | — |
-| 🌦️ **[WeatherApp](https://github.com/abdullah-alam-dev/WeatherApp)** | Real-time weather for any city (OpenWeatherMap API) | — |
-| 📝 **[To-do App](https://github.com/abdullah-alam-dev/To-do-app)** | Classic task manager with localStorage persistence | — |
-| 🔊 **[Text-to-Speech Converter](https://github.com/abdullah-alam-dev/Text-to-speech-converter)** | Type it, hear it — multi-voice speech in the browser | — |
-
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Toolbox
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,react,nodejs,express,postgres,sqlite,kotlin,androidstudio,tailwind,vite,docker,githubactions,git,linux&perline=17&theme=dark" alt="Python, FastAPI, TypeScript, JavaScript, React, Node.js, Express, PostgreSQL, SQLite, Kotlin, Tailwind, Vite, Docker, GitHub Actions, Git, Linux"/>
+<img src="docs/readme/stack-constellation.svg" width="100%" alt="Toolbox constellation: Python, FastAPI, TypeScript, React, Next.js, Kotlin, MCP, RAG, Evals, Pyodide, WebSockets, PostgreSQL, Docker, Playwright"/>
 </div>
 
 | Area | Stack |
 |---|---|
-| 🧠 **AI & LLM engineering** | Gemini (native tool calling, streaming) · Model Context Protocol · RAG (BM25 / TF-IDF, rerankers, citation enforcement) · agent evaluation & trace analysis · prompt-injection defence |
-| 🧪 **Testing & verification** | pytest · property-based testing · mutation testing · adversarial fuzzing · golden evals · CI regression gates · Vitest · Playwright |
+| 🧠 **AI & LLM** | Gemini (native tool calling, streaming) · Model Context Protocol · RAG (BM25/TF-IDF, rerankers, citation enforcement) · agent evaluation & trace analysis · prompt-injection defence |
+| 🧪 **Verification** | pytest · property-based testing · mutation testing · adversarial fuzzing · golden evals · CI regression gates · Vitest · Playwright |
 | ⚙️ **Backend** | Python · FastAPI · WebSockets · Node.js · Express · PostgreSQL · SQLite · REST & SSE |
 | 🎨 **Frontend** | React · Next.js · TypeScript · Tailwind CSS · Vite · vanilla JS that ships |
 | 📱 **Mobile** | Kotlin · Android · Coroutines · MVVM · Room · Google Maps SDK · Fused Location |
-| 🐳 **Infrastructure** | Docker (sandboxed, reproducible) · GitHub Actions CI · GitHub Pages + Pyodide · Hugging Face Spaces · Vercel |
+| 🐳 **Infra** | Docker · GitHub Actions CI · GitHub Pages + Pyodide · Hugging Face Spaces · Vercel |
 
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
-## 🎓 Education
+## 🌌 The Journey
+
+<div align="center">
+<img src="docs/readme/journey.svg" width="100%" alt="Journey: GCUF BS Software Engineering 2026 CGPA 3.42, SMIT Web and Mobile Development 2026, AI Evaluation Engineer at Deaimer, 5 live flagships"/>
+</div>
 
 | | Qualification | Details |
 |---|---|---|
 | 🎓 | **BS Software Engineering** — Government College University Faisalabad (GCUF) | Graduated **June 2026** · CGPA **3.42 / 4.00** |
-| 📜 | **Web & Mobile App Development** (Certification) — Saylani Mass IT Training (SMIT) | Completed **2026** |
+| 📜 | **Web & Mobile App Development** — Saylani Mass IT Training (SMIT) | Completed **2026** |
+| 🔭 | **Currently** | Evaluating frontier agents at **Deaimer** · shipping live, tested flagships · open to elite AI evaluation / LLM engineering teams, worldwide |
 
-<img src="docs/readme/divider.svg" width="100%" alt="divider"/>
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
-## 🔭 Currently
+## 🧰 More Builds
 
-- 🧪 Evaluating frontier AI agents at **Deaimer** — benchmark tasks, exact verifiers, failure analysis.
-- 🚀 Shipping flagship Applied AI systems that are **live, tested, and playable** — the constellation above.
-- 🎯 Open to elite AI evaluation / LLM engineering teams, worldwide.
+<div align="center">
+
+[![⚡ TechGear](https://img.shields.io/badge/%E2%9A%A1_TechGear-Novagear_storefront-0d1620?style=for-the-badge&labelColor=0d1620&color=123a8f)](https://github.com/abdullah-alam-dev/techgear)
+[![🌅 Morrow](https://img.shields.io/badge/%F0%9F%8C%85_Morrow-local--first_workspace-0d1620?style=for-the-badge&labelColor=0d1620&color=1d6b5a)](https://github.com/abdullah-alam-dev/morrow-workspace)
+[![🛍️ Nova Market](https://img.shields.io/badge/%F0%9F%9B%8D%EF%B8%8F_Nova_Market-storefront-0d1620?style=for-the-badge&labelColor=0d1620&color=6b2d8f)](https://github.com/abdullah-alam-dev/product-catalog-app)
+[![🏧 ATM UI](https://img.shields.io/badge/%F0%9F%8F%A7_ATM_UI-feel_the_machine-0d1620?style=for-the-badge&labelColor=0d1620&color=8f6b12)](https://github.com/abdullah-alam-dev/atm-machine-ui)
+[![💻 ATM CLI](https://img.shields.io/badge/%F0%9F%92%BB_ATM_CLI-70_tests-0d1620?style=for-the-badge&labelColor=0d1620&color=123a8f)](https://github.com/abdullah-alam-dev/atm-cli-typescript)
+[![✅ To-Do](https://img.shields.io/badge/%E2%9C%85_To--Do-taken_seriously-0d1620?style=for-the-badge&labelColor=0d1620&color=1d6b5a)](https://github.com/abdullah-alam-dev/todo-app-typescript)
+[![🏥 ClinicFlow](https://img.shields.io/badge/%F0%9F%8F%A5_ClinicFlow-clinic_SaaS-0d1620?style=for-the-badge&labelColor=0d1620&color=8f2d4a)](https://github.com/abdullah-alam-dev/clinicflow-landing-page)
+[![🎵 Spotify Clone](https://img.shields.io/badge/%F0%9F%8E%B5_Spotify_Clone-10_albums_28_songs-0d1620?style=for-the-badge&labelColor=0d1620&color=1d8f4a)](https://github.com/abdullah-alam-dev/Spotify-clone)
+[![🌦️ WeatherApp](https://img.shields.io/badge/%F0%9F%8C%A6%EF%B8%8F_WeatherApp-live_weather-0d1620?style=for-the-badge&labelColor=0d1620&color=125a8f)](https://github.com/abdullah-alam-dev/WeatherApp)
+[![📝 To-do App](https://img.shields.io/badge/%F0%9F%93%9D_To--do_App-classic_tasks-0d1620?style=for-the-badge&labelColor=0d1620&color=5a6b12)](https://github.com/abdullah-alam-dev/To-do-app)
+[![🔊 TTS](https://img.shields.io/badge/%F0%9F%94%8A_Text--to--Speech-multi--voice-0d1620?style=for-the-badge&labelColor=0d1620&color=6b2d8f)](https://github.com/abdullah-alam-dev/Text-to-speech-converter)
+
+<sub>▶ Live: [TechGear](https://techgear-one.vercel.app) · [Morrow](https://morrow-workspace.vercel.app) · [Nova Market](https://abdullah-alam-dev.github.io/product-catalog-app/) · [ATM UI](https://abdullah-alam-dev.github.io/atm-machine-ui/) · [To-Do](https://abdullah-alam-dev.github.io/todo-app-typescript/) · [ClinicFlow](https://abdullah-alam-dev.github.io/clinicflow-landing-page/)</sub>
+
+</div>
+
+<img src="docs/readme/wave-divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -149,7 +164,7 @@ flowchart LR
   <img src="https://raw.githubusercontent.com/abdullah-alam-dev/abdullah-alam-dev/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph animation"/>
 </picture>
 
-<img src="docs/readme/footer.svg" width="100%" alt="Let's build AI that can be verified"/>
+<img src="docs/readme/footer-epic.svg" width="100%" alt="Let's build AI that can be verified — grounded answers, checked numbers, human-approved actions"/>
 
 ## 🤝 Connect
 
@@ -157,6 +172,7 @@ flowchart LR
 [![Email](https://img.shields.io/badge/Email-abdullahalamcs@gmail.com-0d1620?style=for-the-badge&logo=gmail&logoColor=8cebc5&labelColor=0d1620)](mailto:abdullahalamcs@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-abdullah--alam--dev-0d1620?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1620)](https://github.com/abdullah-alam-dev)
 
-**Hiring for AI evaluation, LLM engineering or Applied AI roles?** The flagships above are live — click one, then let's talk.
+### Hiring for AI evaluation, LLM engineering or Applied AI roles?
+**The flagships above are live — click one, then let's talk.** 🚀
 
 </div>
