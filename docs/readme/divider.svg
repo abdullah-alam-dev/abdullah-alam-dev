@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="divider">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes dash{to{stroke-dashoffset:-40}}
+@keyframes sweep{to{transform:rotate(360deg)}}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1200" height="56" fill="none"/>
+<path d="M0 28 Q150 4 300 28 T600 28 T900 28 T1200 28" fill="none" stroke="#54D8FF" stroke-width="2.5" stroke-dasharray="10 8" style="animation:dash 1.6s linear infinite"/>
+<circle r="6" fill="#7CFFB2"><animateMotion dur="7s" repeatCount="indefinite" path="M0 28 Q150 4 300 28 T600 28 T900 28 T1200 28"/></circle>
+<text x="600" y="22" font-size="15" font-weight="800" fill="#eaf7ff" text-anchor="middle" letter-spacing="4">✦ GROUNDED · GOVERNED · VERIFIABLE ✦</text></svg>
