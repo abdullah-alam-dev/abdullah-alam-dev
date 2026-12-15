@@ -21,7 +21,7 @@ text{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif}
     <text x="600" y="148" text-anchor="middle" font-size="15.5" fill="#FF7AC8" font-weight="700">13 tools · 43/43</text></g><g style="animation:floaty 4.85s ease-in-out infinite"><rect x="724" y="30" width="216" height="140" rx="20" fill="#0b1434" stroke="#FFD166" stroke-width="2"/>
     <text x="832" y="84" text-anchor="middle" font-size="40">📚</text>
     <text x="832" y="122" text-anchor="middle" font-size="20" font-weight="900" fill="#fff">FlowBooks</text>
-    <text x="832" y="148" text-anchor="middle" font-size="15.5" fill="#FFD166" font-weight="700">72 tests · 3 languages</text></g><g style="animation:floaty 5.3s ease-in-out infinite"><rect x="956" y="30" width="216" height="140" rx="20" fill="#0b1434" stroke="#FF9F43" stroke-width="2"/>
+    <text x="832" y="148" text-anchor="middle" font-size="15.5" fill="#FFD166" font-weight="700">82 tests · 3 languages</text></g><g style="animation:floaty 5.3s ease-in-out infinite"><rect x="956" y="30" width="216" height="140" rx="20" fill="#0b1434" stroke="#FF9F43" stroke-width="2"/>
     <text x="1064" y="84" text-anchor="middle" font-size="40">📍</text>
     <text x="1064" y="122" text-anchor="middle" font-size="20" font-weight="900" fill="#fff">GeoTaskPro</text>
     <text x="1064" y="148" text-anchor="middle" font-size="15.5" fill="#FF9F43" font-weight="700">Kotlin · APK live</text></g></g><rect width="1198" height="198" x="1" y="1" rx="24" fill="none" stroke="#2a4a8f" stroke-width="2"/></svg>

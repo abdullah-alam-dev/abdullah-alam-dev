@@ -27,5 +27,5 @@
 <rect x="452" y="22" width="104" height="30" rx="15" fill="#ffd54f"/><text x="504" y="42" text-anchor="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#06121f" class="pulse">● LIVE</text>
 <text x="34" y="66" font-family="Verdana,sans-serif" font-size="31" font-weight="bold" fill="url(#ac)">📚 FLOWBOOKS</text>
 <text x="34" y="98" font-family="Verdana,sans-serif" font-size="16" fill="#e8f2ff">Your books can talk</text>
-<text x="34" y="196" font-family="Verdana,sans-serif" font-size="16" fill="#9fd8c9"><tspan x="34" dy="0">✓ Double-entry accounting core</tspan><tspan x="34" dy="24">✓ Aria streaming in 3 languages</tspan><tspan x="34" dy="24">✓ 72 backend tests</tspan></text>
+<text x="34" y="196" font-family="Verdana,sans-serif" font-size="16" fill="#9fd8c9"><tspan x="34" dy="0">✓ Double-entry accounting core</tspan><tspan x="34" dy="24">✓ Aria streaming in 3 languages</tspan><tspan x="34" dy="24">✓ 82 backend tests</tspan></text>
 </g></svg>
